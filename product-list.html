@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product List</title>
+  <link rel="stylesheet" href="css/product-list.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">Delhi Market</div>
+      <div class="header-actions">
+        <a class="header-button" href="product-list.html">Home</a>
+        <a class="header-button" href="product-list.html?view=products">Products</a>
+        <button class="header-button cart-link" id="cartButton" type="button">
+          Cart <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a class="header-button login-button" href="login.html">Login</a>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="hero-panel">
+        <div>
+          <div class="page-label">Shop with confidence</div>
+          <h1 class="page-title">Browse Products</h1>
+          <p class="page-copy">Discover curated products across Electronics, Fashion, Home, and Fitness.</p>
+        </div>
+      </section>
+
+      <aside class="category-panel" id="categoryPanel">
+        <h2>Categories</h2>
+        <div class="category-list" id="categoryList"></div>
+      </aside>
+
+      <section class="product-section">
+        <div class="product-header">
+          <h2>Products</h2>
+          <p id="productCount"></p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Delhi Market. All rights reserved.</p>
+      <p>Secure shopping with fast checkout and friendly support.</p>
+    </footer>
+  </div>
+
+  <script src="js/product-data.js"></script>
+  <script src="js/product-list.js"></script>
+</body>
+</html>

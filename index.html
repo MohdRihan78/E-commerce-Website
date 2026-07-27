@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Shop Landing Page</title>
+  <link rel="stylesheet" href="css/product-list.css" />
+</head>
+<body>
+  <div class="page-shell landing-shell">
+    <header class="site-header">
+      <div class="brand">Delhi Market</div>
+      <div class="header-actions">
+        <a class="header-button" href="index.html">Home</a>
+        <a class="header-button" href="product-list.html">Products</a>
+        <a class="header-button" href="cart.html">Cart</a>
+        <a class="header-button login-button" href="login.html">Login</a>
+      </div>
+    </header>
+
+    <main class="landing-page">
+      <section class="hero-section">
+        <div class="hero-overlay">
+          <div class="hero-copy">
+            <div class="page-label">New season arrivals</div>
+            <h1>Discover modern essentials that elevate every day.</h1>
+            <p>Shop curated products with premium design, fast delivery, and effortless checkout.</p>
+            <div class="hero-actions">
+              <a class="header-button primary-cta" href="product-list.html">Shop collection</a>
+              <a class="header-button secondary-cta" href="login.html">Join now</a>
+            </div>
+            <div class="hero-highlights">
+              <span>Free delivery over $50</span>
+              <span>Secure checkout</span>
+              <span>24/7 support</span>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-badge-pill"> </div>
+            <img src="images/image 5.jpg" alt="Featured products on display" />
+            <div class="hero-card-info">
+              <strong>Premium picks</strong>
+              <p>Fresh arrivals inspired by modern living.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="landing-section benefits-section">
+        <div class="section-heading">
+          <div class="page-label">Key features</div>
+          <h2>Why shoppers love Delhi Market</h2>
+        </div>
+        <div class="trust-strip">
+          <span class="trust-pill">Free delivery over $50</span>
+          <span class="trust-pill">30-day hassle-free returns</span>
+          <span class="trust-pill">Expert support 24/7</span>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Fast shipping</h3>
+            <p>Same-day processing and reliable delivery for every order.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Trusted quality</h3>
+            <p>Curated essentials with premium finishes and lasting value.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Easy returns</h3>
+            <p>Flexible support and stress-free returns when you need them.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="landing-section categories-section">
+        <div class="section-heading">
+          <div class="page-label">Categories</div>
+          <h2>Explore standout collections</h2>
+        </div>
+        <div class="category-grid">
+          <article class="category-card">
+            <img src="images/image 1.jpg" alt="Electronics product photo" />
+            <h3>Electronics</h3>
+            <p>Smart accessories and modern everyday essentials.</p>
+          </article>
+          <article class="category-card">
+            <img src="images/image 2.jpg" alt="Fashion product photo" />
+            <h3>Fashion</h3>
+            <p>Clean silhouettes and confident looks for every season.</p>
+          </article>
+          <article class="category-card">
+            <img src="images/image 3.jpg" alt="Home and wellness product photo" />
+            <h3>Home &amp; Wellness</h3>
+            <p>Comfort-focused pieces that make daily routines feel elevated.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="landing-section featured-section">
+        <div class="section-heading">
+          <div class="page-label">Featured products</div>
+          <h2>Fresh picks worth exploring</h2>
+        </div>
+        <div class="slider-shell">
+          <button class="slider-btn prev" type="button" aria-label="Previous slide">&#10094;</button>
+          <div class="slider-window">
+            <div class="slider-track">
+              <article class="slide-card">
+                <img src="images/image%202.jpg" alt="Real product photo of a smart watch" />
+                <h3>Smart Watch</h3>
+                <p>Track wellness and stay connected with a sleek design.</p>
+              </article>
+              <article class="slide-card">
+                <img src="images/image%203.jpg" alt="Real product photo of casual sneakers" />
+                <h3>Casual Sneakers</h3>
+                <p>Comfortable staples for busy days and weekend plans.</p>
+              </article>
+              <article class="slide-card">
+                <img src="images/image%204.jpg" alt="Real product photo of home decor" />
+                <h3>Designer Handbag</h3>
+                <p>A stylish handbag with plenty of space for daily essentials.</p>
+              </article>
+            </div>
+          </div>
+          <button class="slider-btn next" type="button" aria-label="Next slide">&#10095;</button>
+        </div>
+      </section>
+
+      <section class="landing-section newsletter-section">
+        <div>
+          <div class="page-label">Stay in the loop</div>
+          <h2>Subscribe for new arrivals and exclusive offers.</h2>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Delhi Market. All rights reserved.</p>
+      <p>Secure shopping, friendly support, and a polished experience for every customer.</p>
+    </footer>
+  </div>
+
+  <script>
+    const track = document.querySelector('.slider-track');
+    const prevButton = document.querySelector('.slider-btn.prev');
+    const nextButton = document.querySelector('.slider-btn.next');
+    let currentSlide = 0;
+
+    function updateSlider() {
+      if (!track) return;
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+
+    prevButton?.addEventListener('click', () => {
+      currentSlide = (currentSlide - 1 + 3) % 3;
+      updateSlider();
+    });
+
+    nextButton?.addEventListener('click', () => {
+      currentSlide = (currentSlide + 1) % 3;
+      updateSlider();
+    });
+
+    updateSlider();
+  </script>
+</body>
+</html>

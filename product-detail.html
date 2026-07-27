@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details</title>
+  <link rel="stylesheet" href="css/product-list.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">Delhi Market</div>
+      <div class="header-actions">
+        <a class="header-button" href="product-list.html">Home</a>
+        <a class="header-button" href="product-list.html">Products</a>
+        <button class="header-button cart-link" id="cartButton" type="button">
+          Cart <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a class="header-button login-button" href="login.html">Login</a>
+      </div>
+    </header>
+
+    <main class="page-content cart-content">
+      <div id="productDetail"></div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Delhi Market. All rights reserved.</p>
+      <p>Secure shopping with fast checkout and friendly support.</p>
+    </footer>
+  </div>
+
+  <script src="js/product-data.js"></script>
+  <script src="js/product-detail.js"></script>
+</body>
+</html>
